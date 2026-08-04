@@ -1,0 +1,329 @@
+uid;country;joined_at;paid_at;revenue;payment_id;from_page;product_type
+891266616;Argentina;11.06.2017 15:25;11.10.2017 17:35;6305;19;autorefill;coins
+892186737;Chile;19.10.2017 6:03;11.04.2017 8:53;4732;147;promo_09;premium_no_trial
+891959004;United States of America;24.10.2017 0:12;31.10.2017 2:12;10153;147;trial_vip_popup;trial_premium
+892115478;Spain;20.10.2017 20:39;26.10.2017 6:26;2366;67;empty_likes;other_type
+891592941;Switzerland;31.10.2017 12:40;11.03.2017 16:25;6292;147;promo_09;premium_no_trial
+892245918;France;17.10.2017 21:05;17.10.2017 22:35;6292;147;autoreply_message;premium_no_trial
+891862596;Italy;26.10.2017 1:40;30.10.2017 9:01;1261;19;empty_likes;coins
+891267564;Portugal;11.06.2017 15:06;11.07.2017 13:54;1482;68;none;premium_no_trial
+892395564;United States of America;14.10.2017 23:30;14.10.2017 23:32;2730;67;empty_likes;other_type
+892080081;Switzerland;21.10.2017 15:15;22.10.2017 16:37;4758;147;autoreply_message;premium_no_trial
+892128138;Argentina;20.10.2017 14:49;15.11.2017 2:15;1261;19;menu;coins
+892230228;United States of America;18.10.2017 6:29;22.10.2017 19:16;6292;147;promo_09;premium_no_trial
+892318245;United Kingdom (Great Britain);16.10.2017 11:26;17.10.2017 11:52;3783;67;empty_likes;other_type
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;20.10.2017 8:41;5135;147;autoreply_message;premium_no_trial
+891655107;United States of America;30.10.2017 5:06;11.08.2017 19:12;9087;147;trial_vip_popup;trial_premium
+892230228;United States of America;18.10.2017 6:29;22.10.2017 8:23;3783;67;empty_likes;other_type
+891553092;Chile;11.01.2017 8:36;11.03.2017 19:07;6292;147;promo_09;premium_no_trial
+892318245;United Kingdom (Great Britain);16.10.2017 11:26;19.10.2017 18:34;6305;19;autorefill;coins
+891772902;Spain;27.10.2017 23:39;29.10.2017 10:39;6370;147;left_sidebar_menu;premium_no_trial
+891606141;United States of America;31.10.2017 4:43;11.03.2017 21:14;3783;67;empty_likes;other_type
+891609360;Italy;31.10.2017 2:07;11.01.2017 23:19;3913;146;empty_likes;coins
+891333651;France;11.05.2017 16:32;11.09.2017 15:34;728;146;empty_likes;coins
+892307238;Spain;16.10.2017 16:01;16.10.2017 20:41;63037;147;left_sidebar_menu;premium_no_trial
+891637005;Spain;30.10.2017 15:22;30.10.2017 16:18;1261;19;autorefill;coins
+891805089;Italy;27.10.2017 9:35;31.10.2017 11:52;3913;19;empty_likes;coins
+891897387;Australia;25.10.2017 10:44;11.02.2017 12:44;13208;147;trial_vip_popup;trial_premium
+891308457;Belgium;11.05.2017 22:28;11.06.2017 14:40;2314;67;empty_likes;other_type
+891805089;Italy;27.10.2017 9:35;29.10.2017 15:26;728;19;empty_likes;coins
+892115478;Spain;20.10.2017 20:39;20.10.2017 20:43;6474;147;left_sidebar_menu;premium_no_trial
+892435536;United States of America;14.10.2017 2:54;14.10.2017 2:57;4537;147;dating;premium_no_trial
+891637005;Spain;30.10.2017 15:22;11.02.2017 13:48;3783;67;gifts;other_type
+891841425;Chile;26.10.2017 14:51;31.10.2017 15:20;3783;67;empty_likes;other_type
+891805089;Italy;27.10.2017 9:35;29.10.2017 15:26;728;146;empty_likes;coins
+891647544;Israel;30.10.2017 10:14;11.06.2017 12:31;11102;147;trial_vip_popup;trial_premium
+891080040;Israel;11.10.2017 4:59;11.12.2017 11:45;3783;67;empty_likes;other_type
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;26.10.2017 8:55;3614;19;menu;coins
+891160029;United States of America;11.08.2017 15:19;11.08.2017 15:25;3692;67;none;other_type
+891170697;United Kingdom (Great Britain);11.08.2017 9:55;11.08.2017 10:30;4693;147;left_sidebar_menu;premium_no_trial
+892254654;Belgium;17.10.2017 17:29;24.10.2017 19:45;12935;147;trial_vip_popup;trial_premium
+892080081;Switzerland;21.10.2017 15:15;22.10.2017 13:38;8346;146;empty_likes;coins
+892089717;Spain;21.10.2017 11:05;26.10.2017 10:52;3900;147;autoreply_message;premium_no_trial
+892354854;France;15.10.2017 18:51;11.05.2017 16:02;3900;146;menu;coins
+892438776;United States of America;14.10.2017 0:54;23.10.2017 12:31;12727;147;trial_vip_popup;trial_premium
+891317289;Chile;11.05.2017 20:23;11.06.2017 16:04;481;19;none;coins
+891077727;Argentina;11.10.2017 6:38;11.10.2017 16:33;6292;147;left_sidebar_menu;premium_no_trial
+892157331;United Arab Emirates;19.10.2017 21:42;19.10.2017 21:46;4914;147;left_sidebar_menu;premium_no_trial
+891266616;Argentina;11.06.2017 15:25;11.08.2017 5:22;6305;19;empty_likes;coins
+891778551;United Arab Emirates;27.10.2017 21:26;27.10.2017 22:30;81796;147;left_sidebar_menu;premium_no_trial
+891068079;Argentina;11.10.2017 11:45;11.11.2017 4:20;4004;146;empty_likes;coins
+891664350;Germany;30.10.2017 0:21;11.01.2017 22:36;2327;67;empty_mutual;other_type
+891857007;Spain;26.10.2017 6:37;26.10.2017 6:51;4095;147;none;premium_no_trial
+891957045;United Kingdom (Great Britain);24.10.2017 1:15;28.10.2017 18:06;2145;67;fans;other_type
+891080040;Israel;11.10.2017 4:59;11.12.2017 11:40;3783;67;empty_likes;other_type
+891841425;Chile;26.10.2017 14:51;30.10.2017 1:36;6292;147;popular_users_block;premium_no_trial
+892153296;United States of America;19.10.2017 23:20;11.02.2017 2:24;4537;147;promo_09;premium_no_trial
+891307146;Belgium;11.05.2017 22:46;11.05.2017 23:26;10608;68;none;premium_no_trial
+891213609;United States of America;11.07.2017 13:38;11.07.2017 22:30;6292;147;autoreply_message;premium_no_trial
+891592941;Switzerland;31.10.2017 12:40;11.04.2017 14:16;3900;146;empty_likes;coins
+891647544;Israel;30.10.2017 10:14;11.03.2017 14:02;6305;19;autorefill;coins
+891080040;Israel;11.10.2017 4:59;13.11.2017 0:14;1261;19;empty_likes;coins
+891938808;France;24.10.2017 13:34;11.06.2017 22:49;12649;147;trial_vip_popup;trial_premium
+891208638;Israel;11.07.2017 15:43;11.08.2017 19:01;871;19;empty_likes;coins
+891592491;United States of America;31.10.2017 12:53;11.08.2017 14:58;9087;147;trial_vip_popup;trial_premium
+892197879;Italy;18.10.2017 22:22;18.10.2017 22:39;1261;19;gifts;coins
+891655107;United States of America;30.10.2017 5:06;31.10.2017 18:39;2730;67;gifts;other_type
+892230228;United States of America;18.10.2017 6:29;24.10.2017 6:11;1261;19;menu;coins
+891841425;Chile;26.10.2017 14:51;11.02.2017 21:31;6305;19;empty_likes;coins
+891080040;Israel;11.10.2017 4:59;13.11.2017 0:24;1261;19;autorefill;coins
+891539271;France;11.01.2017 15:54;11.06.2017 2:16;6292;147;user_profile;premium_no_trial
+891774063;United States of America;27.10.2017 23:10;27.10.2017 23:38;2756;68;none;premium_no_trial
+891308457;Belgium;11.05.2017 22:28;11.06.2017 14:41;3913;146;empty_likes;coins
+891328884;Italy;11.05.2017 17:44;13.11.2017 19:45;16952;147;trial_vip_popup;trial_premium
+891805089;Italy;27.10.2017 9:35;28.10.2017 13:08;2314;67;empty_likes;other_type
+892385232;United States of America;15.10.2017 5:41;16.10.2017 8:30;6292;147;promo_09;premium_no_trial
+892247952;United States of America;17.10.2017 20:21;11.04.2017 4:57;6422;147;promo_09;premium_no_trial
+891722802;United States of America;29.10.2017 2:08;11.04.2017 17:39;1261;19;menu;coins
+892230228;United States of America;18.10.2017 6:29;24.10.2017 6:11;1261;19;empty_likes;coins
+891080040;Israel;11.10.2017 4:59;14.11.2017 20:16;1261;19;empty_likes;coins
+891625629;Italy;30.10.2017 19:29;11.11.2017 10:21;6292;147;popular_users_block;premium_no_trial
+891323850;Chile;11.05.2017 18:57;11.12.2017 21:01;13273;147;left_sidebar_menu;trial_premium
+892174794;United States of America;19.10.2017 13:55;21.10.2017 20:08;897;19;empty_likes;coins
+892343331;France;15.10.2017 22:08;15.10.2017 23:24;2873;68;none;premium_no_trial
+891637005;Spain;30.10.2017 15:22;30.10.2017 15:59;1261;19;autorefill;coins
+891208638;Israel;11.07.2017 15:43;11.08.2017 19:01;871;146;empty_likes;coins
+892331310;Italy;16.10.2017 3:06;16.10.2017 18:24;6539;147;promo_09;premium_no_trial
+892190826;United States of America;19.10.2017 1:58;20.10.2017 16:12;845;146;empty_likes;coins
+891862596;Italy;26.10.2017 1:40;30.10.2017 9:01;1261;19;empty_likes;coins
+892307238;Spain;16.10.2017 16:01;16.10.2017 20:42;12610;19;menu;coins
+891877569;France;25.10.2017 19:32;11.02.2017 1:55;12675;147;trial_vip_popup;trial_premium
+892314981;Belgium;16.10.2017 12:51;24.10.2017 19:20;1261;19;empty_likes;coins
+891219540;Australia;11.07.2017 10:50;11.07.2017 10:58;4719;0;none;premium_no_trial
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;26.10.2017 8:53;689;146;empty_likes;coins
+891826944;Germany;26.10.2017 20:47;31.10.2017 22:51;6292;147;popular_users_block;premium_no_trial
+892215174;Belgium;18.10.2017 15:17;25.10.2017 17:17;16835;147;trial_vip_popup;trial_premium
+891291906;Spain;11.06.2017 4:21;11.06.2017 4:59;6292;147;autoreply_message;premium_no_trial
+892149546;United States of America;20.10.2017 1:03;27.10.2017 3:03;9087;147;trial_vip_popup;trial_premium
+892230228;United States of America;18.10.2017 6:29;31.10.2017 7:04;3783;67;empty_likes;other_type
+891664350;Germany;30.10.2017 0:21;11.03.2017 2:57;19513;146;empty_likes;coins
+891662685;France;30.10.2017 0:53;30.10.2017 0:59;2717;67;none;other_type
+892435536;United States of America;14.10.2017 2:54;14.10.2017 16:50;897;146;empty_likes;coins
+892085121;United Kingdom (Great Britain);21.10.2017 13:07;22.10.2017 14:46;6292;147;left_sidebar_menu;premium_no_trial
+891182466;Belgium;11.08.2017 1:08;11.08.2017 22:59;3042;19;none;coins
+891902067;Italy;25.10.2017 7:59;25.10.2017 10:39;741;146;menu;coins
+892230228;United States of America;18.10.2017 6:29;22.10.2017 23:23;1261;19;autorefill;coins
+891949272;Chile;24.10.2017 7:25;24.10.2017 23:53;6305;19;empty_likes;coins
+892190826;United States of America;19.10.2017 1:58;20.10.2017 16:12;845;19;empty_likes;coins
+891112263;United States of America;11.09.2017 15:59;11.11.2017 14:55;4680;147;popular_users_chat;premium_no_trial
+891295332;United States of America;11.06.2017 2:33;11.06.2017 2:40;9100;147;dating;premium_no_trial
+892197879;Italy;18.10.2017 22:22;19.10.2017 1:57;1261;19;autorefill;coins
+891532506;United States of America;11.01.2017 18:51;11.06.2017 12:30;4537;147;autoreply_message;premium_no_trial
+892128138;Argentina;20.10.2017 14:49;11.02.2017 6:11;6305;19;autorefill;coins
+892204536;France;18.10.2017 19:50;18.10.2017 19:55;6409;147;autoreply_message;premium_no_trial
+892358799;United States of America;15.10.2017 17:36;18.10.2017 1:12;6305;19;empty_likes;coins
+891312516;United States of America;11.05.2017 21:27;11.12.2017 23:28;12727;147;trial_vip_popup;trial_premium
+891961587;Portugal;23.10.2017 23:05;26.10.2017 12:38;6292;147;promo_09;premium_no_trial
+891911091;Belgium;25.10.2017 0:49;25.10.2017 2:25;6292;147;dating;premium_no_trial
+891791565;Lithuania;27.10.2017 16:03;11.03.2017 21:54;12766;147;trial_vip_popup;trial_premium
+891952095;United States of America;24.10.2017 5:29;24.10.2017 5:58;4537;147;autoreply_message;premium_no_trial
+891961587;Portugal;23.10.2017 23:05;25.10.2017 1:24;6305;19;empty_likes;coins
+892101666;United States of America;21.10.2017 3:38;28.10.2017 5:38;12727;147;trial_vip_popup;trial_premium
+891625629;Italy;30.10.2017 19:29;13.11.2017 21:14;1261;19;autorefill;coins
+891962115;Spain;23.10.2017 22:53;31.10.2017 0:54;16653;147;trial_vip_popup;trial_premium
+892225545;Argentina;18.10.2017 9:55;25.10.2017 12:18;10699;147;trial_vip_popup;trial_premium
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;24.10.2017 8:33;2483;19;none;coins
+891606141;United States of America;31.10.2017 4:43;11.03.2017 21:14;6305;19;empty_likes;coins
+891232197;Italy;11.07.2017 3:04;11.07.2017 10:02;3900;146;empty_likes;coins
+891924273;France;24.10.2017 19:38;25.10.2017 7:39;12818;147;trial_vip_popup;trial_premium
+891655107;United States of America;30.10.2017 5:06;31.10.2017 18:40;897;146;gifts;coins
+891206280;United States of America;11.07.2017 16:38;14.11.2017 18:38;9087;147;trial_vip_popup;trial_premium
+891937068;Portugal;24.10.2017 14:22;11.01.2017 5:34;2015;19;none;coins
+891355422;United States of America;11.05.2017 9:48;11.05.2017 9:49;4537;147;popular_users_block;premium_no_trial
+892128138;Argentina;20.10.2017 14:49;28.10.2017 22:49;6305;19;empty_likes;coins
+891728889;United States of America;28.10.2017 23:09;11.05.2017 1:15;9087;147;trial_vip_popup;trial_premium
+892106799;United States of America;21.10.2017 0:21;28.10.2017 2:21;12727;147;trial_vip_popup;trial_premium
+891112263;United States of America;11.09.2017 15:59;13.11.2017 21:32;6305;19;autorefill;coins
+891877863;United States of America;25.10.2017 19:23;27.10.2017 2:14;12610;19;empty_likes;coins
+892345869;Chile;15.10.2017 21:22;15.10.2017 21:35;2457;67;empty_likes;other_type
+892331310;Italy;16.10.2017 3:06;17.10.2017 0:14;2366;67;fans;other_type
+891580662;Italy;31.10.2017 17:43;11.10.2017 14:17;12896;147;trial_vip_popup;trial_premium
+892064328;United States of America;21.10.2017 20:54;21.10.2017 23:00;6292;147;autoreply_message;premium_no_trial
+892069761;Argentina;21.10.2017 19:07;23.10.2017 20:14;6305;19;empty_likes;coins
+892278621;United States of America;17.10.2017 2:58;18.10.2017 14:34;4602;146;empty_likes;coins
+891949272;Chile;24.10.2017 7:25;24.10.2017 8:14;6292;147;autoreply_message;premium_no_trial
+891878595;Italy;25.10.2017 19:06;11.02.2017 12:22;1261;19;empty_likes;coins
+891219540;Australia;11.07.2017 10:50;11.07.2017 10:58;4719;147;none;premium_no_trial
+892358799;United States of America;15.10.2017 17:36;16.10.2017 14:12;1261;19;empty_likes;coins
+892064328;United States of America;21.10.2017 20:54;22.10.2017 1:30;6305;19;empty_likes;coins
+891655107;United States of America;30.10.2017 5:06;11.06.2017 18:32;4550;19;empty_likes;coins
+892384110;United States of America;15.10.2017 6:33;23.10.2017 13:23;9087;147;trial_vip_popup;trial_premium
+891841752;United States of America;26.10.2017 14:44;11.09.2017 0:24;1586;67;empty_likes;other_type
+891080040;Israel;11.10.2017 4:59;13.11.2017 0:13;1261;19;empty_likes;coins
+891247233;United States of America;11.06.2017 21:19;14.11.2017 23:21;9919;147;trial_vip_popup;trial_premium
+891436977;Spain;11.03.2017 20:48;11.10.2017 22:48;16666;147;trial_vip_popup;trial_premium
+891675498;United States of America;29.10.2017 20:56;11.07.2017 1:55;9087;147;trial_vip_popup;trial_premium
+892174794;United States of America;19.10.2017 13:55;21.10.2017 20:12;4537;147;left_sidebar_menu;premium_no_trial
+891995541;Ukraine;23.10.2017 8:05;25.10.2017 15:57;1261;19;empty_likes;coins
+891266616;Argentina;11.06.2017 15:25;11.07.2017 0:08;6292;147;promo_09;premium_no_trial
+891510537;United States of America;11.02.2017 8:11;11.09.2017 10:19;9087;147;trial_vip_popup;trial_premium
+892243980;Germany;17.10.2017 21:52;25.10.2017 17:08;12727;147;trial_vip_popup;trial_premium
+892332372;Portugal;16.10.2017 2:27;22.10.2017 1:42;6578;147;promo_09;premium_no_trial
+891625629;Italy;30.10.2017 19:29;13.11.2017 21:13;1261;19;empty_likes;coins
+891637005;Spain;30.10.2017 15:22;30.10.2017 15:57;1261;19;autorefill;coins
+891722802;United States of America;29.10.2017 2:08;11.03.2017 1:17;6305;19;empty_likes;coins
+891647544;Israel;30.10.2017 10:14;31.10.2017 20:12;6305;19;empty_likes;coins
+892364742;Switzerland;15.10.2017 15:38;15.10.2017 16:00;4797;147;autoreply_message;premium_no_trial
+891259935;Argentina;11.06.2017 17:33;11.07.2017 19:55;5278;147;popular_users_block;premium_no_trial
+891637005;Spain;30.10.2017 15:22;30.10.2017 16:08;1261;19;autorefill;coins
+891637005;Spain;30.10.2017 15:22;30.10.2017 15:53;1261;19;gifts;coins
+892334679;Belgium;16.10.2017 1:15;24.10.2017 12:49;6461;147;promo_09;premium_no_trial
+891112263;United States of America;11.09.2017 15:59;11.12.2017 12:59;6305;19;menu;coins
+891862596;Italy;26.10.2017 1:40;29.10.2017 14:14;6292;147;promo_09;premium_no_trial
+892128138;Argentina;20.10.2017 14:49;15.11.2017 2:15;6305;19;autorefill;coins
+892011144;United States of America;22.10.2017 22:18;22.10.2017 22:58;1261;19;empty_likes;coins
+892272390;France;17.10.2017 8:13;20.10.2017 1:51;1859;19;none;coins
+891664350;Germany;30.10.2017 0:21;11.01.2017 22:36;6279;147;left_sidebar_menu;premium_no_trial
+891306822;United Arab Emirates;11.05.2017 22:51;11.06.2017 16:39;6292;147;dating;premium_no_trial
+891675681;Italy;29.10.2017 20:53;31.10.2017 6:44;6305;19;empty_likes;coins
+891333651;France;11.05.2017 16:32;11.09.2017 15:34;728;19;empty_likes;coins
+891937068;Portugal;24.10.2017 14:22;27.10.2017 22:22;2015;19;none;coins
+891789270;Italy;27.10.2017 17:03;11.04.2017 21:23;728;146;gifts;coins
+892278621;United States of America;17.10.2017 2:58;20.10.2017 20:07;4550;19;empty_likes;coins
+891883854;United States of America;25.10.2017 16:55;25.10.2017 16:59;6461;147;autoreply_message;premium_no_trial
+892357668;United States of America;15.10.2017 17:58;23.10.2017 13:44;12727;147;dating;trial_premium
+892314981;Belgium;16.10.2017 12:51;22.10.2017 9:40;6292;147;promo_09;premium_no_trial
+892078278;Chile;21.10.2017 15:56;28.10.2017 17:58;9945;147;trial_vip_popup;trial_premium
+892128138;Argentina;20.10.2017 14:49;31.10.2017 15:46;10673;147;trial_vip_popup;trial_premium
+892435536;United States of America;14.10.2017 2:54;14.10.2017 16:50;897;19;empty_likes;coins
+891452592;France;11.03.2017 14:51;11.04.2017 20:12;2925;67;none;other_type
+891632037;United States of America;30.10.2017 17:15;11.06.2017 19:36;9087;147;trial_vip_popup;trial_premium
+891075072;United States of America;11.10.2017 8:23;14.11.2017 21:44;2327;67;empty_likes;other_type
+891659976;Canada;30.10.2017 1:55;11.06.2017 3:55;12831;147;trial_vip_popup;trial_premium
+891902067;Italy;25.10.2017 7:59;26.10.2017 16:38;1482;19;sympathy;other_type
+891644802;Argentina;30.10.2017 11:50;30.10.2017 12:23;5265;147;left_sidebar_menu;premium_no_trial
+892174794;United States of America;19.10.2017 13:55;21.10.2017 20:07;897;146;empty_likes;coins
+892190826;United States of America;19.10.2017 1:58;19.10.2017 2:32;7982;147;autoreply_message;premium_no_trial
+892435536;United States of America;14.10.2017 2:54;14.11.2017 4:57;4537;147;dating;premium_no_trial
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;23.10.2017 13:54;5161;147;promo_09;premium_no_trial
+892336548;France;16.10.2017 0:27;11.10.2017 21:26;12714;147;trial_vip_popup;trial_premium
+891728544;United States of America;28.10.2017 23:18;11.05.2017 1:18;12727;147;trial_vip_popup;trial_premium
+891136632;Argentina;11.09.2017 2:17;13.11.2017 21:55;10413;68;none;premium_no_trial
+891862596;Italy;26.10.2017 1:40;30.10.2017 9:06;1261;19;autorefill;coins
+892225545;Argentina;18.10.2017 9:55;22.10.2017 7:52;6305;19;empty_likes;coins
+891949272;Chile;24.10.2017 7:25;24.10.2017 23:52;3783;67;empty_likes;other_type
+891365604;United Kingdom (Great Britain);11.05.2017 3:50;11.05.2017 3:54;4537;147;send_message;premium_no_trial
+891654267;United States of America;30.10.2017 5:47;30.10.2017 6:02;5265;147;left_sidebar_menu;premium_no_trial
+891625629;Italy;30.10.2017 19:29;11.12.2017 0:39;1261;19;empty_likes;coins
+891290967;United States of America;11.06.2017 4:54;11.06.2017 5:14;4537;147;left_sidebar_menu;premium_no_trial
+892331310;Italy;16.10.2017 3:06;16.10.2017 12:03;3965;146;empty_likes;coins
+892106949;United States of America;21.10.2017 0:17;21.10.2017 1:48;6292;147;send_message;premium_no_trial
+891637005;Spain;30.10.2017 15:22;30.10.2017 15:48;3783;67;menu;other_type
+891143379;Italy;11.08.2017 22:35;14.11.2017 19:59;6500;147;popular_users_block;premium_no_trial
+891080040;Israel;11.10.2017 4:59;13.11.2017 0:15;1261;19;autorefill;coins
+891950754;Portugal;24.10.2017 6:24;31.10.2017 8:39;16913;147;left_sidebar_menu;trial_premium
+891748476;Israel;28.10.2017 14:47;28.10.2017 14:56;6292;147;dating;premium_no_trial
+891995541;Ukraine;23.10.2017 8:05;23.10.2017 10:02;6357;147;left_sidebar_menu;premium_no_trial
+892278621;United States of America;17.10.2017 2:58;20.10.2017 20:08;2730;67;empty_likes;other_type
+892040748;United States of America;22.10.2017 10:12;22.10.2017 10:37;845;146;ad_to_photo;coins
+892157331;United Arab Emirates;19.10.2017 21:42;20.10.2017 12:37;4602;146;empty_likes;coins
+891494307;Turkey;11.02.2017 16:45;11.05.2017 17:23;507;146;ad_to_photo;coins
+891452592;France;11.03.2017 14:51;11.10.2017 16:51;12701;147;trial_vip_popup;trial_premium
+891391332;France;11.04.2017 18:16;11.04.2017 18:26;2717;68;none;premium_no_trial
+892062660;United States of America;21.10.2017 21:28;31.10.2017 0:53;1261;19;empty_likes;coins
+891494307;Turkey;11.02.2017 16:45;11.05.2017 17:22;1573;67;ad_to_photo;other_type
+891435993;Canada;11.03.2017 21:08;11.03.2017 21:21;2548;19;none;coins
+892059429;United States of America;21.10.2017 22:33;21.10.2017 22:38;4537;147;left_sidebar_menu;premium_no_trial
+892011144;United States of America;22.10.2017 22:18;22.10.2017 22:27;6292;147;autoreply_message;premium_no_trial
+892070361;Chile;21.10.2017 18:54;24.10.2017 17:18;6292;147;left_sidebar_menu;premium_no_trial
+891672225;Austria;29.10.2017 21:59;11.08.2017 13:54;4056;19;none;coins
+891995541;Ukraine;23.10.2017 8:05;26.10.2017 9:37;1261;19;empty_likes;coins
+892009254;Italy;22.10.2017 22:57;23.10.2017 0:06;2353;67;empty_likes;other_type
+892021680;Canada;22.10.2017 18:37;29.10.2017 20:37;9815;147;trial_vip_popup;trial_premium
+892055331;United Arab Emirates;22.10.2017 0:04;29.10.2017 20:35;6292;147;left_sidebar_menu;premium_no_trial
+891672225;Austria;29.10.2017 21:59;11.06.2017 23:58;4056;68;none;premium_no_trial
+891668253;Chile;29.10.2017 23:08;11.10.2017 14:16;6305;19;empty_likes;coins
+891396237;United States of America;11.04.2017 16:42;11.04.2017 16:48;6292;147;autoreply_message;premium_no_trial
+892064328;United States of America;21.10.2017 20:54;22.10.2017 1:30;6305;19;empty_likes;coins
+891482937;United States of America;11.02.2017 21:36;11.02.2017 21:52;4732;147;send_message;premium_no_trial
+891494307;Turkey;11.02.2017 16:45;11.09.2017 19:30;7033;147;trial_vip_popup;trial_premium
+892001514;United States of America;23.10.2017 2:40;26.10.2017 7:24;4537;147;promo_09;premium_no_trial
+891861999;United Kingdom (Great Britain);26.10.2017 2:05;11.02.2017 13:03;6292;147;promo_09;premium_no_trial
+892332372;Portugal;16.10.2017 2:27;26.10.2017 23:05;741;146;ad_to_photo;coins
+892009254;Italy;22.10.2017 22:57;23.10.2017 0:06;2353;67;empty_likes;other_type
+892070361;Chile;21.10.2017 18:54;24.10.2017 17:20;3783;67;empty_likes;other_type
+892070361;Chile;21.10.2017 18:54;24.10.2017 17:19;3783;67;empty_likes;other_type
+891957045;United Kingdom (Great Britain);24.10.2017 1:15;28.10.2017 15:10;5148;147;left_sidebar_menu;premium_no_trial
+891907050;Argentina;25.10.2017 3:44;13.11.2017 22:50;10413;68;none;premium_no_trial
+891750606;France;28.10.2017 13:51;29.10.2017 14:38;7813;146;empty_likes;coins
+892139829;United Kingdom (Great Britain);20.10.2017 8:38;22.10.2017 12:44;5161;147;promo_09;premium_no_trial
+892230228;United States of America;18.10.2017 6:29;22.10.2017 8:52;3783;67;empty_likes;other_type
+892324413;Spain;16.10.2017 8:03;16.10.2017 18:13;6292;147;fans;premium_no_trial
+891722802;United States of America;29.10.2017 2:08;11.04.2017 17:46;1261;19;menu;coins
+892029222;France;22.10.2017 15:35;25.10.2017 0:50;6292;147;promo_09;premium_no_trial
+891902067;Italy;25.10.2017 7:59;25.10.2017 13:25;3783;67;menu;other_type
+892435536;United States of America;14.10.2017 2:54;14.10.2017 16:47;2730;67;empty_likes;other_type
+891260820;United States of America;11.06.2017 17:16;11.06.2017 17:37;897;146;gifts;coins
+891637005;Spain;30.10.2017 15:22;11.02.2017 13:48;6305;19;gifts;coins
+892009254;Italy;22.10.2017 22:57;26.10.2017 1:29;2366;67;ad_to_photo;other_type
+891365754;United States of America;11.05.2017 3:45;11.05.2017 3:52;3861;147;autoreply_message;premium_no_trial
+892230228;United States of America;18.10.2017 6:29;22.10.2017 23:22;1261;19;empty_likes;coins
+891160029;United States of America;11.08.2017 15:19;11.08.2017 15:48;3692;68;none;premium_no_trial
+892053750;United States of America;22.10.2017 0:46;28.10.2017 8:16;1261;19;ad_to_photo;coins
+892333464;United States of America;16.10.2017 1:51;16.10.2017 1:57;4537;147;none;premium_no_trial
+891789768;Israel;27.10.2017 16:51;11.06.2017 15:15;11102;147;trial_vip_popup;trial_premium
+892164795;France;19.10.2017 18:44;26.10.2017 20:48;16562;147;trial_vip_popup;trial_premium
+891436563;United States of America;11.03.2017 20:56;11.07.2017 12:04;14040;19;none;coins
+891675681;Italy;29.10.2017 20:53;31.10.2017 20:15;6305;19;autorefill;coins
+892001991;Italy;23.10.2017 2:20;11.11.2017 7:45;3926;146;empty_likes;coins
+891698172;Germany;29.10.2017 14:02;11.05.2017 18:01;16341;147;autoreply_message;trial_premium
+892230228;United States of America;18.10.2017 6:29;24.10.2017 6:08;3783;67;menu;other_type
+891854379;United States of America;26.10.2017 8:30;26.10.2017 9:42;4537;147;popular_users_block;premium_no_trial
+892318245;United Kingdom (Great Britain);16.10.2017 11:26;17.10.2017 11:56;6305;19;empty_likes;coins
+891637005;Spain;30.10.2017 15:22;30.10.2017 16:00;1261;19;autorefill;coins
+891937068;Portugal;24.10.2017 14:22;27.10.2017 22:24;2015;68;none;premium_no_trial
+891080040;Israel;11.10.2017 4:59;14.11.2017 20:15;1261;19;empty_likes;coins
+891681744;France;29.10.2017 19:11;31.10.2017 0:39;6344;147;promo_09;premium_no_trial
+891581349;France;31.10.2017 17:26;11.08.2017 21:15;2314;67;empty_likes;other_type
+892045743;Israel;22.10.2017 7:04;23.10.2017 20:17;1261;19;autorefill;coins
+892190826;United States of America;19.10.2017 1:58;20.10.2017 16:08;2379;67;empty_likes;other_type
+891606141;United States of America;31.10.2017 4:43;11.03.2017 21:13;6305;19;empty_likes;coins
+891637005;Spain;30.10.2017 15:22;11.02.2017 13:39;6396;147;left_sidebar_menu;premium_no_trial
+892318245;United Kingdom (Great Britain);16.10.2017 11:26;19.10.2017 6:33;6292;147;left_sidebar_menu;premium_no_trial
+892354854;France;15.10.2017 18:51;15.10.2017 19:26;6435;147;autoreply_message;premium_no_trial
+891494307;Turkey;11.02.2017 16:45;11.08.2017 23:09;2587;19;ad_to_photo;coins
+891668253;Chile;29.10.2017 23:08;11.09.2017 1:39;3783;67;empty_likes;other_type
+891722802;United States of America;29.10.2017 2:08;11.04.2017 17:47;1261;19;menu;coins
+892045743;Israel;22.10.2017 7:04;23.10.2017 20:17;1261;19;empty_likes;coins
+892146561;Portugal;20.10.2017 3:05;20.10.2017 3:16;7969;147;autoreply_message;premium_no_trial
+891208638;Israel;11.07.2017 15:43;11.09.2017 17:27;871;19;empty_likes;coins
+892062660;United States of America;21.10.2017 21:28;31.10.2017 0:53;1261;19;empty_likes;coins
+891436563;United States of America;11.03.2017 20:56;11.05.2017 16:05;9360;68;none;premium_no_trial
+891672225;Austria;29.10.2017 21:59;11.07.2017 11:26;4056;19;none;coins
+891999189;Chile;23.10.2017 4:57;11.04.2017 19:46;4732;147;popular_users_block;premium_no_trial
+891637005;Spain;30.10.2017 15:22;11.02.2017 13:38;6292;147;left_sidebar_menu;premium_no_trial
+892354854;France;15.10.2017 18:51;11.05.2017 16:00;2314;67;menu;other_type
+891118668;Canada;11.09.2017 13:24;11.11.2017 3:11;897;146;empty_likes;coins
+892040748;United States of America;22.10.2017 10:12;29.10.2017 12:16;12883;147;autoreply_message;trial_premium
+891303645;United States of America;11.05.2017 23:44;11.06.2017 0:04;6292;147;autoreply_message;premium_no_trial
+891755772;United States of America;28.10.2017 11:19;29.10.2017 3:57;4602;146;empty_likes;coins
+891068079;Argentina;11.10.2017 11:45;11.12.2017 15:23;6292;147;promo_09;premium_no_trial
+891310119;United States of America;11.05.2017 22:03;13.11.2017 0:27;9087;147;trial_vip_popup;trial_premium
+892115478;Spain;20.10.2017 20:39;29.10.2017 15:06;2314;67;empty_likes;other_type
+891267564;Portugal;11.06.2017 15:06;11.09.2017 15:21;1482;19;none;coins
+891365604;United Kingdom (Great Britain);11.05.2017 3:50;11.11.2017 3:31;2158;67;empty_likes;other_type
+891516846;United Kingdom (Great Britain);11.02.2017 2:03;11.09.2017 4:35;10400;147;trial_vip_popup;trial_premium
+891932496;United Kingdom (Great Britain);24.10.2017 16:19;11.04.2017 14:09;6292;147;promo_09;premium_no_trial
+891606141;United States of America;31.10.2017 4:43;11.03.2017 21:13;3783;67;empty_likes;other_type
+891291573;United States of America;11.06.2017 4:33;11.09.2017 5:55;6292;147;left_sidebar_menu;premium_no_trial
+892111575;Germany;20.10.2017 22:14;20.10.2017 22:27;7930;147;left_sidebar_menu;premium_no_trial
+892045743;Israel;22.10.2017 7:04;22.10.2017 18:35;6292;147;dating;premium_no_trial
+891118668;Canada;11.09.2017 13:24;11.11.2017 3:13;897;19;empty_likes;coins
+891182466;Belgium;11.08.2017 1:08;11.08.2017 10:19;3042;68;none;premium_no_trial
+892230228;United States of America;18.10.2017 6:29;22.10.2017 23:23;1261;19;empty_likes;coins
+892040748;United States of America;22.10.2017 10:12;29.10.2017 3:34;2366;67;empty_likes;other_type
+891691062;Belgium;29.10.2017 16:19;11.05.2017 18:35;16614;147;popular_users_block;trial_premium
+892075512;United States of America;21.10.2017 16:58;11.08.2017 12:18;9958;147;trial_vip_popup;trial_premium
+891722802;United States of America;29.10.2017 2:08;11.05.2017 5:49;12727;147;trial_vip_popup;trial_premium
+891393735;Spain;11.04.2017 17:31;11.04.2017 18:05;6292;147;dating;premium_no_trial
+892053750;United States of America;22.10.2017 0:46;28.10.2017 8:12;6292;147;autoreply_message;premium_no_trial
+891985866;Belgium;23.10.2017 13:19;25.10.2017 22:43;3965;146;empty_likes;coins
+891673269;United Arab Emirates;29.10.2017 21:40;11.05.2017 23:49;13247;147;dating;trial_premium
+892032072;United Kingdom (Great Britain);22.10.2017 14:21;23.10.2017 15:37;3588;68;none;premium_no_trial
+892045743;Israel;22.10.2017 7:04;23.10.2017 20:17;1261;19;empty_likes;coins
+891435993;Canada;11.03.2017 21:08;11.03.2017 21:26;3549;68;none;premium_no_trial
+891985866;Belgium;23.10.2017 13:19;30.10.2017 15:35;16640;147;trial_vip_popup;trial_premium
+891491145;United States of America;11.02.2017 18:13;11.09.2017 20:32;12727;147;send_message;trial_premium
+892053750;United States of America;22.10.2017 0:46;28.10.2017 8:17;1261;19;autorefill;coins
+891668253;Chile;29.10.2017 23:08;15.11.2017 0:57;9997;147;trial_vip_popup;trial_premium
+891459291;Spain;11.03.2017 11:43;11.03.2017 11:57;6292;147;autoreply_message;premium_no_trial
