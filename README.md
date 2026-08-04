@@ -74,7 +74,6 @@ The analysis includes:
 
 - `analysis.ipynb` — full analysis
 - `data/` — source datasets
-- `images/` — charts and visualizations
 - `README.md` — project description
 
 ## Experiment Conclusion
