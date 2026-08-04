@@ -76,12 +76,71 @@ The analysis includes:
 - `data/` — source datasets
 - `README.md` — project description
 
-## Experiment Conclusion
+## Experiment Results
 
 The experiment did not provide sufficient evidence to roll out the new subscription price to all users.
 
-- Purchase conversion did not increase significantly. After adjustment for multiple comparisons, the minimum p-value for the key comparison between the test group and Control 1 was 0.0627, above the significance level of 0.05.
-- The median revenue per paying user increased significantly in the test group compared with both control groups.
-- However, the increase in ARPPU did not lead to a statistically significant increase in ARPU because purchase conversion remained unchanged.
+### Group Metrics
 
-**Recommendation:** do not apply the new subscription price to the entire user base in its current form.
+| Group | Total Users | Paying Users | Conversion Rate | ARPU | ARPPU |
+|---|---:|---:|---:|---:|---:|
+| Test | 4,290 | 128 | 2.98% | 450 | 15,082 |
+| Control 1 | 4,316 | 169 | 3.92% | 504 | 12,864 |
+| Control 2 | 4,231 | 154 | 3.64% | 350 | 9,616 |
+
+### Purchase Conversion
+
+The test group had the lowest purchase conversion rate:
+
+- Test: **2.98%**
+- Control 1: **3.92%**
+- Control 2: **3.64%**
+
+For the key comparison between Test and Control 1:
+
+- raw p-value: **0.0209**
+- Holm-adjusted p-value: **0.0627**
+- Bonferroni-adjusted p-value: **0.0627**
+
+After correction for multiple comparisons, the difference was not statistically significant at the **0.05** level.
+
+### ARPPU
+
+The test group had the highest revenue per paying user:
+
+- Test: **15,082**
+- Control 1: **12,864**
+- Control 2: **9,616**
+
+Bootstrap confidence intervals for the median ARPPU difference:
+
+- Test vs Control 1: **[1,469; 4,836]**
+- Test vs Control 2: **[3,185; 6,376.5]**
+- Control 1 vs Control 2: **[45.34; 3,445]**
+
+All intervals were above zero, indicating statistically significant differences in median ARPPU.
+
+### ARPU
+
+Despite the higher ARPPU, the test group did not achieve the highest ARPU:
+
+- Test: **450**
+- Control 1: **504**
+- Control 2: **350**
+
+The 95% confidence intervals for mean ARPU differences all included zero:
+
+- Test vs Control 1: **[-321.38; 152.19]**
+- Test vs Control 2: **[-35.57; 248.64]**
+- Control 1 vs Control 2: **[-19.81; 407.64]**
+
+This indicates that the observed ARPU differences were not statistically significant.
+
+A statistically significant ARPPU difference was also observed between Control 1 and Control 2. This may reflect baseline group imbalance, country mix differences, or the influence of a small number of high-value payers. Therefore, the ARPPU uplift in the test group should be interpreted with caution.
+
+
+### Recommendation
+
+**Do not roll out the new subscription price to the entire user base in its current form.**
+
+The test increased revenue per paying user, but the lower conversion rate offset this effect. As a result, the experiment did not produce a statistically significant improvement in ARPU.
